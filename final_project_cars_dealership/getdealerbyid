@@ -1,0 +1,2 @@
+$ curl -X GET http://127.0.0.1:3030/fetchDealer/1
+[{"_id":"674f8a12c3b4a10012a4e201","id":1,"city":"El Paso","state":"Texas","st":"TX","address":"3 Nova Court","zip":"88563","lat":31.6948,"long":-106.3,"short_name":"Holdlamis","full_name":"Holdlamis Car Dealership","__v":0}]

@@ -1,0 +1,2 @@
+$ curl -X GET http://127.0.0.1:3030/fetchDealers/Kansas
+[{"_id":"674f8a12c3b4a10012a4e208","id":8,"city":"Topeka","state":"Kansas","st":"KS","address":"288 Larry Place","zip":"66642","lat":39.0429,"long":-95.7697,"short_name":"Bytecard","full_name":"Bytecard Car Dealership","__v":0}]

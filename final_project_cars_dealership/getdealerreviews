@@ -1,0 +1,2 @@
+$ curl -X GET http://127.0.0.1:3030/fetchReviews/dealer/15
+[{"_id":"674f8a12c3b4a10012a4e101","id":1,"name":"Berkly Shepley","dealership":15,"review":"Total grid-enabled service-desk","purchase":true,"purchase_date":"07/11/2020","car_make":"Audi","car_model":"A6","car_year":2010,"__v":0}]

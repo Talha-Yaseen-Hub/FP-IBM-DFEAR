@@ -1,0 +1,17 @@
+Run actions/checkout@v4
+Run actions/setup-python@v5
+  with:
+    python-version: 3.12
+Run python -m pip install --upgrade pip
+  Successfully installed pip-24.3.1
+  Successfully installed flake8-7.1.1 mccabe-0.7.0 pycodestyle-2.12.1 pyflakes-3.2.0
+Run flake8 server/djangoapp server/djangoproj --count --select=E9,F63,F7,F82 --show-source --statistics
+0
+Run actions/setup-node@v4
+  with:
+    node-version: 18
+Run npm install -g jshint
+  added 30 packages in 2s
+Run jshint server/database/app.js
+Linting completed with 0 errors.
+Job succeeded.
